@@ -23,10 +23,10 @@ cd ..
 * update the file `tests/expected.yaml`as follows: `make -e gen-expected` (the option `-e` is only necessary if the `HELM` environment variable is set)
 * create a branch; commit, push, do a pull request, and wait for CI test results. 
 * if the CI is successful, merge the pull request
-* create a tag on master and push it::
+* create a tag on master and push it. In this example, we are creating a new release 0.0.42, update the commands as needed:
 ```
 git checkout master
 git pull
-git tag  0.0.42
+git tag 0.0.42
 git push origin 0.0.42
 ```
