@@ -9,19 +9,21 @@ sed -i 's,0.0.41,0.0.42,g' Chart.yaml README.md tests/chart/Chart.yaml
 sed -i 's,RC25,RC26,g' Chart.yaml README.md tests/chart/Chart.yaml
 ```
 
-### submodule_config:
+### submodule_config
+In this example, we update to GS-Cloud RC26; adapt the command according to your need:
 ```
 cd submodule_config
 git checkout master
 git pull
-git checkout v1.0-RC26 # prendre le bon tag hein ;)
+git checkout v1.0-RC26
 cd ..
 ```
 
 ### Final steps
-- mettre à jour le fichier de tests/expected.yaml: `make -e gen-expected` ( le `-e` n'est nécessaire que si tu as setté `HELM` )
-- commit, push, PR, attendre que les tests passent, demander à Stéphane si il y a une bourde avec c2cciutls-etc, merger la PR
-- faire un tag sur master et le pousser:
+* update the file `tests/expected.yaml`as follows: `make -e gen-expected` (the option `-e` is only necessary if the `HELM` environment variable is set)
+* create a branch; commit, push, do a pull request, and wait for CI test results. 
+* if the CI is successful, merge the pull request
+* create a tag on master and push it::
 ```
 git checkout master
 git pull
