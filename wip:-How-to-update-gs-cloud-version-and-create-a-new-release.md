@@ -14,7 +14,7 @@ In this example, we update to GS-Cloud RC26; adapt the command according to your
 cd submodule_config
 git checkout master
 git pull
-git checkout v1.0-RC26
+git checkout v1.0-RC30
 cd ..
 ```
 
